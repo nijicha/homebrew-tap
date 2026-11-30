@@ -1,9 +1,9 @@
 cask "openbot" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.81.1"
-  sha256 arm:   "24cb7161c54d9396b54a0085a449cb5713eb6211474a9ce4b01d3995eaf1b345",
-         intel: "f23548f158966fe6e4a1b30829e3db00b02d2beb11f0aa53d915a6a4ec9c4f77"
+  version "0.81.2"
+  sha256 arm:   "0a7c80b294f46a7b2030a721f8428acbc93a6d735981002ae1f6328953bdef97",
+         intel: "ff9afb21dfe4d9f3d4394da6911553d6a8a19ce6e3c28030708d35ae90ee425b"
 
   url "https://github.com/nightly-labs/openbot/releases/download/v#{version}/OpenBot-#{version}-#{arch}.dmg"
   name "OpenBot"
@@ -22,10 +22,8 @@ cask "openbot" do
 
   zap trash: [
     "~/Library/Application Support/OpenBot",
-    "~/Library/Caches/app.openbot.desktop",
-    "~/Library/Caches/app.openbot.desktop.ShipIt",
-    "~/Library/Logs/OpenBot",
+    "~/Library/Caches/cua-driver",
+    "~/Library/Caches/openbot-updater",
     "~/Library/Preferences/app.openbot.desktop.plist",
-    "~/Library/Saved Application State/app.openbot.desktop.savedState",
   ]
 end
