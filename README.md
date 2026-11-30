@@ -11,6 +11,16 @@ brew install nijicha/tap/walkie
 walkie setup
 ```
 
+## Apps
+
+| Cask | What |
+| --- | --- |
+| `openbot` | [OpenBot](https://openbot.run/): a team of AI agents on your Mac, using the AI plans you already pay for. Not in homebrew/cask yet. Updates itself. |
+
+```sh
+brew install --cask nijicha/tap/openbot
+```
+
 ## Fonts
 
 Homebrew casks for the LINE Seed fonts that [homebrew/cask](https://github.com/Homebrew/homebrew-cask) doesn't carry. `font-line-seed-jp` is already in homebrew/cask.
